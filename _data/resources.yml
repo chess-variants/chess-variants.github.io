@@ -32,6 +32,12 @@ items:
     link: https://www.youtube.com/@janggifrance
     link_text: Watch
     tags: Janggi
+  - title: Brain TV
+    description: |-
+      Youtube channel of the Korean TV channel Brain TV with broadcasts of Janggi games and tournaments in Korean. Automatically generated English subtitles and dubbing are available, but the translation quality is rather poor.
+    link: https://www.youtube.com/channel/UCV1ye25Ivr09IPh71ENcVpw
+    link_text: Watch
+    tags: Janggi
   - title: Xiangqi.com on Youtube
     description: |-
       Youtube channel of xiangqi.com.
