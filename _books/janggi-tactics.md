@@ -4,3 +4,4 @@ subtitle: by Fabian Fichter
 layout: product
 tags: [Janggi,Tactics]
 ---
+Available on Amazon.
