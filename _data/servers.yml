@@ -88,3 +88,11 @@ items:
     link: https://xiangqi.one
     link_text: Play
     tags: Xiangqi
+  - title: Play Face to Face
+    description: |-
+      Free browser site, no download or account needed. Play against a friend through a shared link,
+      with optional video chat, or against the computer. Janggi is also available in Korean.
+      Rules guides for Shogi and Janggi are included.
+    link: https://www.playfacetoface.com
+    link_text: Play
+    tags: Shogi,Janggi,Xiangqi
