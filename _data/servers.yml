@@ -88,3 +88,10 @@ items:
     link: https://xiangqi.one
     link_text: Play
     tags: Xiangqi
+  - title: MuchGems
+    description: |-
+      Browser game site with Xiangqi and Jieqi (hidden Xiangqi), against the computer, on one device or online by invite link.
+      No account or download needed. It is a small site, so an invite link works better than random matching.
+    link: https://muchgems.com/en/jieqi-hidden-xiangqi/
+    link_text: Play
+    tags: Xiangqi,Jieqi
